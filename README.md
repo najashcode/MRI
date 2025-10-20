@@ -1,2 +1,3 @@
 # MRI
-Programa de Inventario práctico de Restaurante
+## Mobile Restaurant Inventory Managment 
+### Programa de Inventario práctico de Restaurante
